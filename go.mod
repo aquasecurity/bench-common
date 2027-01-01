@@ -1,6 +1,6 @@
 module github.com/aquasecurity/bench-common
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/fatih/color v1.14.1
@@ -35,6 +35,6 @@ require (
 	go.uber.org/atomic v1.9.0 // indirect
 	go.uber.org/multierr v1.8.0 // indirect
 	golang.org/x/sys v0.4.0 // indirect
-	golang.org/x/text v0.6.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 )
